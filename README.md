@@ -1,48 +1,27 @@
-# TrustProof | AI-Powered Second Opinion
+# Zainab Syed | Professional Portfolio
 
-### Ontario Tech University Capstone Project 2026
-Industry Partner: Informatica
+I am a fourth-year Networking and IT Security student at Ontario Tech University and an AWS Certified Cloud Practitioner, seeking co-op opportunities in technology.
 
-## About the Project
+## Areas of Interest
 
-TrustProof is an AI-powered consumer claim assessment tool designed to help users identify misleading claims, misinformation, suspicious messages, and potential scams.
+- Cybersecurity and Networking
+- Cloud Computing and Infrastructure
+- Artificial Intelligence
+- Data Analysis and Reporting
+- Application Development
+- IT Project Management
 
-The project combines academic research, artificial intelligence, cybersecurity, cloud computing, and evidence-based reasoning.
+## Professional Documents
 
-## Key Features
+- [Resume](./Zainab_Syed_Updated_Resume.pdf)
+- [Cover Letter](./Zainab_Syed_Updated_Cover_Letter.pdf)
 
-- AI-powered text and image claim analysis
-- Cloud-based analysis using Google Gemini
-- Private and offline analysis through compatible local AI models
-- Downloadable Universal Compact Markdown framework
-- Mobile-friendly Progressive Web Application
-- Structured evidence assessment and persuasive influence analysis
+## Featured Project
 
-## My Contributions
+**TrustProof:** An AI-powered claim assessment application developed in collaboration with industry partner Informatica and presented at Ontario Tech University's Capstone Showcase.
 
-- Collaborated directly with our industry client and capstone team.
-- Contributed to research, dataset development, and AI model evaluation.
-- Developed and deployed application features using Cloudflare and Google Gemini.
-- Implemented cloud and private/offline user options.
-- Incorporated client feedback into the application.
-- Presented and demonstrated TrustProof at Ontario Tech University's Capstone Showcase.
+[Explore TrustProof](https://trustproof-app.pages.dev)
 
-## Technologies Used
+## Connect With Me
 
-- JavaScript, HTML, CSS
-- React Native and Expo
-- Google Gemini API
-- Cloudflare Workers
-- Cloudflare Pages
-- REST APIs
-- Markdown
-- Prompt Engineering
-- Generative AI
-
-## Live Application
-
-https://trustproof-app.pages.dev
-
-## Project Purpose
-
-Question confidently. Decide wisely.
+[LinkedIn](https://www.linkedin.com/in/zainab-syed-it)
