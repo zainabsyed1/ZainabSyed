@@ -14,6 +14,10 @@ Developed a dashboard to monitor project budgets, milestones, risks, financial p
 
 **Tools:** Power BI, SQL, Excel, Power Query
 
+#Academic Projects Presentation
+
+https://docs.google.com/presentation/d/1GfesP6MmH4X1NADt2apROM1NgUh6THjrT7FN7PKm_T0/edit?usp=sharing
+
 ## Skills Demonstrated
 
 - Data analysis and visualization
